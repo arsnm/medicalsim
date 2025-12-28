@@ -1,0 +1,14 @@
+# macOS related
+.DS_Store
+
+# Python related
+__pycache__
+.venv
+
+# Output, data
+/data
+docs
+/models
+
+# VS-Code related
+.vscode
